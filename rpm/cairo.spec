@@ -1,7 +1,7 @@
 Name:       cairo
 
 Summary:    A vector graphics library
-Version:    1.18.2
+Version:    1.18.6
 Release:    1
 License:    LGPLv2 or MPLv1.1
 URL:        https://github.com/sailfishos/cairo
@@ -59,6 +59,7 @@ needed for developing software which uses the cairo Gobject library.
     -Dfreetype=enabled \
     -Dglib=enabled \
     -Dgtk_doc=false \
+    -Dlzo=disabled \
     -Dpng=enabled \
     -Dspectre=disabled \
     -Dsymbol-lookup=disabled \
